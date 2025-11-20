@@ -1,0 +1,35 @@
+body {
+  display: flex;
+  height: 100vh;
+  background: rgb(255, 255, 255);
+}
+
+.kakek {
+  width: 400px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  background-color: black;
+}
+
+.bapak {
+  flex: 1;
+  display: flex;
+}
+
+.anak {
+  flex: 1;
+  margin: 1px;
+}
+
+.baris1 .anak {
+  background: red;
+}
+
+.baris2 .anak {
+  background: blue;
+}
+
+.baris3 .anak {
+  background-color: green;
+}

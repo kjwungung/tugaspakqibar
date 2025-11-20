@@ -1,0 +1,59 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: #f0f0f0;
+  color: #222;
+}
+
+.kontainer-utama {
+  width: 100%;
+  padding: 20px;
+}
+
+.jejeran-bendera {
+  display: flex;
+  gap: 40px;
+  overflow-x: auto;
+  padding-left: 40px;
+}
+
+.kotak-bendera {
+  width: 320px;
+  height: 190px;
+  background: #fff;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  overflow: hidden;
+  flex-shrink: 0;
+  position: relative;
+}
+
+/* Jepang */
+#flag-japan {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+}
+
+#flag-japan .lingkar-merah {
+  width: 100px;
+  height: 100px;
+  background: #d32;
+  border-radius: 50%;
+}
+
+/* Polandia */
+#flag-poland {
+  background: linear-gradient(white 50%, #d32 50%);
+}
+
+/* Ukraina */
+#flag-ukraine {
+  background: linear-gradient(#005BBB 50%, #FFD500 50%);
+}
+
+/* Estonia */
+#flag-estonia {
+  background: linear-gradient(#0072CE 33%, black 33% 66%, white 66%);
+}
